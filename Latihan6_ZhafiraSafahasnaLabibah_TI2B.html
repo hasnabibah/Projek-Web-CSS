@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link rel="stylesheet" href="style.css">
+
+<style>
+
+h1 {
+  font-family: serif;
+  text-align: center;
+}
+
+h2 {
+  margin-left: 3.5%;
+}
+
+p {
+  color: black;
+  margin-left:3.5%;
+  margin-right:3.5%;
+}
+
+.flex-container {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  background-color: #D7FCFC;
+  padding: 10px;
+  gap: 10px;
+}
+
+.flex-container div {
+  background-color: white;
+  padding: 20px;
+  font-size: 20px;
+  border-radius: 8px;
+  transition: 0.3s;
+}
+
+.flex-container div:hover {
+  background-color: #77C7C2;
+  transform: scale(1.05);
+}
+.container {
+  display: grid;
+  grid-template-areas:
+    "header header"
+    "menu content"
+    "footer footer";
+  grid-template-columns: 1fr 3fr;
+  gap: 10px;
+  background-color:#D7FCFC;
+  padding: 10px;
+  border-radius: 10px;
+}
+
+.container div {
+  background-color: white;
+  padding: 15px;
+  border-radius: 8px;
+}
+
+.header {
+  grid-area: header;
+  text-align: center;
+}
+
+.menu {
+  grid-area: menu;
+}
+
+.content {
+  grid-area: content;
+}
+
+.footer {
+  grid-area: footer;
+  text-align: center;
+}
+
+.header {
+  grid-area: header;
+  text-align: center;
+}
+
+.menu {
+  grid-area: menu;
+}
+
+.content {
+  grid-area: content;
+}
+
+.footer {
+  grid-area: footer;
+  text-align: center;
+}
+
+@media (max-width: 600px) {
+  .container {
+    grid-template-areas:
+      "header"
+      "menu"
+      "content"
+      "footer";
+    grid-template-columns: 1fr;
+  }
+
+  .flex-container {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+
+@media (min-width: 601px) and (max-width: 900px) {
+  .container {
+    grid-template-columns: 1fr 2fr;
+  }
+}
+
+@media (min-width: 901px) {
+  .container {
+    max-width: 1000px;
+    margin: auto;
+  }
+}
+
+</style>
+</head>
+
+<body>
+
+<h1 style="font-size:75px;"> Zaza Tour and Travel </h1>
+<h2 style="font-size:25px;"> MELAYANI PILIHAN DESTINASI WISATA AKHIR TAHUN! </h2>
+
+<p style="font-family:arial;"> Hadir untuk memberikan pengalaman liburan yang nyaman, aman, dan berkesan bagi setiap pelanggan. Dengan berbagai pilihan destinasi wisata menarik, mulai dari keindahan alam, wisata budaya, hingga perjalanan religi, Zaza Tour and Travel berkomitmen menjadi partner terbaik dalam setiap perjalanan Anda.</p>
+
+<p style="font-family:arial;"> Kami menyediakan paket wisata yang fleksibel dan terjangkau, didukung oleh pelayanan profesional serta fasilitas yang memadai. Kepuasan pelanggan menjadi prioritas utama kami, sehingga setiap perjalanan dirancang dengan penuh perhatian terhadap kenyamanan, keamanan, dan kualitas layanan.
+
+Bersama Zaza Tour and Travel, wujudkan perjalanan impian Anda menjadi pengalaman yang tak terlupakan </p>
+
+<br><br> <div class="flex-container">
+  <div> Jogja </div>
+  <div> Bali </div>
+  <div> Nusa Tenggara Barat </div>  
+  <div> Malang </div>
+  <div> Pulau Seribu <br> </div>
+</div>
+
+<br><br><br><div class="container">
+  <div class="header"><h2> Pricelist Promo Akhir Tahun </h2></div>
+  <div class="menu">
+    <a href="#"> https://www.yogyes.com/id/yogyakarta-tourism-object/ </a><br>
+    <a href="#"> https://inivie.com/discover-bali/tempat-wisata-di-bali </a><br>
+    <a href="#"> https://www.tripadvisor.co.id/Attractions-g297732-Activities-c57-West_Nusa_Tenggara.html </a><br>
+	<a href="#"> https://dealls.com/pengembangan-karir/tempat-wisata-malang </a><br>
+	<a href="#"> https://www.tripadvisor.co.id/Attractions-g2304086-Activities-Thousand_Islands_Java.html </a>
+  </div>
+  <div class="content">
+    <h3> Jogja: </h3>
+    <p> Rp.500.000 include: PP, Transport, Sarapan, Makan Siang, Makan Malam </p>
+	<h3> Bali: </h3>
+	<p> Rp.1.100.000 include: PP, Transport, Sarapan, Makan Siang, Makan Malam </p>
+	<h3> Nusa Tenggara Barat: </h3>
+	<p> Rp.2.300.000 include: Tiket Pesawat PP, Transport, Sarapan, Makan Siang, Makan Malam </p>
+	<h3> Malang: </h3>
+	<p> Rp.500.000 include: PP, Transport, Sarapan, Makan Siang, Makan Malam </p> 
+	<h3> Pulau Seribu: </h3>
+	<p> Rp.700.000 include: Tiket Kapal PP, Transport, Sarapan, Makan Siang, Makan Malam </p>
+  </div>
+  <div class="footer"><h4> Harga sudah termasuk pajak </h4></div>
+</div><br><br><br> 
+
+</body>
+</html>
